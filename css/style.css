@@ -150,6 +150,11 @@ nav {
     background: var(--color-gary);
 }
 
+.action-btn:active,
+.search-btn:active {
+    transform: scale(0.98);
+}
+
 /* object-fit: contain сохраняет пропорции иконки внутри заданного квадрата */
 .action-btn img,
 .search-btn img {
