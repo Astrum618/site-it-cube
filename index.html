@@ -16,6 +16,7 @@
       <div class="top-bar__info-sector">
         <div class="sector-phone">
           <img src="img/phone.svg" alt="phone">
+          <!-- span - это универсальный строчный контейнер, который позволяет выделить фрагмент текста или другой информации внутри других элементов для последующей стилизации -->
           <span class="number">+7 (343) 363-07-77</span>
         </div>
         <div class="sector-adress">
@@ -36,6 +37,7 @@
   <header>
     <div class="header__container container">
       <img src="img/siteIcon.svg" alt="ITCUBE">
+      <!-- nav - это семантический контейнер, который обозначает блок навигационных ссылок на сайте или в разделе документа -->
       <nav class="nav">
         <ul class="nav__list">
           <li><a href="#" class="nav__link">О центре</a></li>
@@ -53,6 +55,7 @@
         </button>
       </div>
       <!-- Кнопка «три полосочки» для планшетов и телефонов (на десктопе скрыта) -->
+      <!-- aria-expanded - его задача — сообщить вспомогательным технологиям текущее состояние элемента -->
       <button class="burger-btn" type="button" aria-label="Открыть меню" aria-expanded="false">
         <span></span>
         <span></span>
@@ -75,6 +78,7 @@
         </a>
       </div>
 
+      <!-- Значение get указывает, что данные должны быть закодированы в строку запроса и добавлены прямо к URL-адресу в адресной строке браузера -->
       <form class="mobile-menu__search" action="#" method="get">
         <input type="search" class="mobile-menu__search-input" placeholder="Поиск..." aria-label="Поиск">
         <button type="submit" class="mobile-menu__search-btn" aria-label="Найти">
@@ -266,6 +270,7 @@
 
       <div class="teachers__grid">
         <!-- Левая карточка -->
+        <!-- article - это часть страницы, которая имеет смысл сама по себе и может быть использована отдельно от остального содержимого -->
         <article class="teacher-card teacher-card--left">
           <div class="teacher-card__photo">
             <img src="img/No_photo.svg" alt="Дюкина В.Д.">

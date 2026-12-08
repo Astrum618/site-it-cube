@@ -8,6 +8,7 @@
     --color-purple: #7C6EAF;
 }
 
+/* базовый сброс свойств */
 * {
     margin: 0;
     padding: 0;
@@ -78,6 +79,7 @@ header {
     padding: 15px 40px;
     display: flex;
     align-items: center;
+    /* При использовании space-between элементы равномерно распределяются по всей ширине контейнера. При этом крайние элементы прижимаются к краям контейнера, а отступы есть только между соседними элементами */
     justify-content: space-between;
 }
 
@@ -99,6 +101,7 @@ nav {
     text-decoration: none;
     color: var(--color-dark-blue);
     font-weight: 500;
+    /* transition позволяет создавать плавные переходы между двумя состояниями элемента, например, при наведении курсора, фокусе или нажатии */
     transition: color 0.4s ease;
     /* Плавная смена цвета при наведении */
 }
@@ -152,6 +155,7 @@ nav {
 
 .action-btn:active,
 .search-btn:active {
+    /* transform позволяет визуально трансформировать элемент — поворачивать, масштабировать, перемещать или искажать его форму */
     transform: scale(0.98);
 }
 
